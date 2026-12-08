@@ -18,6 +18,9 @@ Welcome to my repository for the **Cyber Security (02041610096)** course! Here i
 When I step away from the keyboard, you will usually find me outdoors:
 - **Hiking & Mountain Climbing** — chasing summits and fresh air
 - **Cave Exploration** — discovering hidden underground landscapes
+
+  <img src="images/cave-exploration.jpg" alt="Cave Exploration" width="300" />
+
 - **Exploring Nature** — traveling to scenic natural spots
 - **Running & Working Out** — staying active and building endurance
 
